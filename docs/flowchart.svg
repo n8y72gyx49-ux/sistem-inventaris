@@ -1,0 +1,115 @@
+<svg viewBox="0 0 1000 1300" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#22342F"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="1300" fill="#EFEDE6"/>
+
+  <!-- Title -->
+  <text x="500" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#1B2B29">Flowchart Alur Proses - Aplikasi Toko &amp; Inventaris</text>
+
+  <!-- Start -->
+  <ellipse cx="500" cy="90" rx="70" ry="28" fill="#22342F"/>
+  <text x="500" y="95" text-anchor="middle" fill="#fff" font-size="14" font-weight="600">MULAI</text>
+  <line x1="500" y1="118" x2="500" y2="150" stroke="#22342F" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Halaman Publik -->
+  <rect x="400" y="150" width="200" height="55" rx="6" fill="#fff" stroke="#22342F" stroke-width="2"/>
+  <text x="500" y="173" text-anchor="middle" font-size="13" font-weight="600">Pengunjung membuka</text>
+  <text x="500" y="190" text-anchor="middle" font-size="13" font-weight="600">Katalog Publik (index.php)</text>
+  <line x1="500" y1="205" x2="500" y2="240" stroke="#22342F" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Decision: Login? -->
+  <polygon points="500,240 600,300 500,360 400,300" fill="#fff" stroke="#22342F" stroke-width="2"/>
+  <text x="500" y="295" text-anchor="middle" font-size="13" font-weight="600">Login sebagai</text>
+  <text x="500" y="312" text-anchor="middle" font-size="13" font-weight="600">Admin/Kasir?</text>
+
+  <!-- No branch: stay public -->
+  <line x1="400" y1="300" x2="220" y2="300" stroke="#22342F" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="310" y="292" text-anchor="middle" font-size="12" fill="#A93E3E" font-weight="600">Tidak</text>
+  <rect x="70" y="272" width="150" height="55" rx="6" fill="#fff" stroke="#22342F" stroke-width="2"/>
+  <text x="145" y="295" text-anchor="middle" font-size="12" font-weight="600">Tetap melihat</text>
+  <text x="145" y="311" text-anchor="middle" font-size="12" font-weight="600">katalog produk</text>
+  <line x1="145" y1="327" x2="145" y2="1230" stroke="#22342F" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Yes branch -->
+  <text x="530" y="345" text-anchor="middle" font-size="12" fill="#3F7A5C" font-weight="600">Ya</text>
+  <line x1="500" y1="360" x2="500" y2="400" stroke="#22342F" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Login form -->
+  <rect x="400" y="400" width="200" height="55" rx="6" fill="#fff" stroke="#22342F" stroke-width="2"/>
+  <text x="500" y="423" text-anchor="middle" font-size="13" font-weight="600">Input username</text>
+  <text x="500" y="440" text-anchor="middle" font-size="13" font-weight="600">&amp; password</text>
+  <line x1="500" y1="455" x2="500" y2="490" stroke="#22342F" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Decision valid -->
+  <polygon points="500,490 600,545 500,600 400,545" fill="#fff" stroke="#22342F" stroke-width="2"/>
+  <text x="500" y="540" text-anchor="middle" font-size="13" font-weight="600">Data valid?</text>
+  <text x="500" y="557" text-anchor="middle" font-size="11" fill="#666">cek tabel users</text>
+
+  <!-- invalid loop back -->
+  <line x1="600" y1="545" x2="700" y2="545" stroke="#22342F" stroke-width="2"/>
+  <line x1="700" y1="545" x2="700" y2="427" stroke="#22342F" stroke-width="2"/>
+  <line x1="700" y1="427" x2="602" y2="427" stroke="#22342F" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="650" y="537" text-anchor="middle" font-size="12" fill="#A93E3E" font-weight="600">Tidak, tampilkan error</text>
+
+  <line x1="500" y1="600" x2="500" y2="635" stroke="#22342F" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="525" y="622" font-size="12" fill="#3F7A5C" font-weight="600">Ya</text>
+
+  <!-- Dashboard -->
+  <rect x="380" y="635" width="240" height="55" rx="6" fill="#C69A2E" stroke="#22342F" stroke-width="2"/>
+  <text x="500" y="658" text-anchor="middle" font-size="13" font-weight="700">Dashboard</text>
+  <text x="500" y="675" text-anchor="middle" font-size="12">Rekapitulasi data toko</text>
+  <line x1="500" y1="690" x2="500" y2="725" stroke="#22342F" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Decision: pilih menu -->
+  <polygon points="500,725 620,790 500,855 380,790" fill="#fff" stroke="#22342F" stroke-width="2"/>
+  <text x="500" y="785" text-anchor="middle" font-size="13" font-weight="600">Pilih menu</text>
+  <text x="500" y="802" text-anchor="middle" font-size="12">yang dituju</text>
+
+  <!-- Branch: Master Data -->
+  <line x1="380" y1="790" x2="230" y2="790" stroke="#22342F" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="60" y="763" width="170" height="55" rx="6" fill="#fff" stroke="#22342F" stroke-width="2"/>
+  <text x="145" y="786" text-anchor="middle" font-size="12" font-weight="600">Master Data</text>
+  <text x="145" y="802" text-anchor="middle" font-size="11">Kategori/Supplier/Produk/User</text>
+  <line x1="145" y1="818" x2="145" y2="850" stroke="#22342F" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="60" y="850" width="170" height="70" rx="6" fill="#fff" stroke="#22342F" stroke-width="2"/>
+  <text x="145" y="875" text-anchor="middle" font-size="12" font-weight="600">CRUD: Tambah,</text>
+  <text x="145" y="892" text-anchor="middle" font-size="12" font-weight="600">Edit, Hapus, Lihat</text>
+  <text x="145" y="908" text-anchor="middle" font-size="11" fill="#666">data tersimpan di DB</text>
+
+  <!-- Branch: Transaksi -->
+  <line x1="500" y1="855" x2="500" y2="900" stroke="#22342F" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="410" y="900" width="180" height="55" rx="6" fill="#fff" stroke="#22342F" stroke-width="2"/>
+  <text x="500" y="923" text-anchor="middle" font-size="12" font-weight="600">Transaksi Penjualan</text>
+  <text x="500" y="940" text-anchor="middle" font-size="11">Pilih produk &amp; jumlah</text>
+  <line x1="500" y1="955" x2="500" y2="990" stroke="#22342F" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="410" y="990" width="180" height="55" rx="6" fill="#fff" stroke="#22342F" stroke-width="2"/>
+  <text x="500" y="1013" text-anchor="middle" font-size="12" font-weight="600">Simpan transaksi &amp;</text>
+  <text x="500" y="1030" text-anchor="middle" font-size="12" font-weight="600">kurangi stok produk</text>
+  <line x1="500" y1="1045" x2="500" y2="1080" stroke="#22342F" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="410" y="1080" width="180" height="55" rx="6" fill="#fff" stroke="#22342F" stroke-width="2"/>
+  <text x="500" y="1103" text-anchor="middle" font-size="12" font-weight="600">Cetak struk</text>
+  <text x="500" y="1120" text-anchor="middle" font-size="11">(transaksi_detail.php)</text>
+
+  <!-- Branch: Laporan -->
+  <line x1="620" y1="790" x2="800" y2="790" stroke="#22342F" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="760" y="763" width="170" height="55" rx="6" fill="#fff" stroke="#22342F" stroke-width="2"/>
+  <text x="845" y="786" text-anchor="middle" font-size="12" font-weight="600">Laporan Penjualan</text>
+  <text x="845" y="802" text-anchor="middle" font-size="11">filter rentang tanggal</text>
+  <line x1="845" y1="818" x2="845" y2="850" stroke="#22342F" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="760" y="850" width="170" height="55" rx="6" fill="#fff" stroke="#22342F" stroke-width="2"/>
+  <text x="845" y="873" text-anchor="middle" font-size="12" font-weight="600">Cetak laporan via</text>
+  <text x="845" y="890" text-anchor="middle" font-size="12" font-weight="600">browser (print)</text>
+
+  <!-- Merge to Logout -->
+  <line x1="145" y1="920" x2="145" y2="1230" stroke="#22342F" stroke-width="2"/>
+  <line x1="500" y1="1135" x2="500" y2="1230" stroke="#22342F" stroke-width="2"/>
+  <line x1="845" y1="905" x2="845" y2="1230" stroke="#22342F" stroke-width="2"/>
+
+  <line x1="145" y1="1230" x2="855" y2="1230" stroke="#22342F" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="400" y="1230" width="200" height="50" rx="6" fill="#fff" stroke="#22342F" stroke-width="2"/>
+  <text x="500" y="1259" text-anchor="middle" font-size="13" font-weight="600">Logout / Selesai</text>
+
+</svg>
